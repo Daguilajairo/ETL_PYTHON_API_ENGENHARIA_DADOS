@@ -1,0 +1,83 @@
+# 🚀 ETL API → PostgreSQL
+
+Projeto de ETL utilizando:
+- Python
+- Pandas
+- PostgreSQL
+- SQLAlchemy
+
+## 📌 Objetivo
+
+Extrair dados de uma API pública, transformar os dados com Pandas e carregar no PostgreSQL.
+
+---
+
+## 🔥 Tecnologias utilizadas
+
+- Python
+- Pandas
+- Requests
+- SQLAlchemy
+- PostgreSQL
+
+---
+
+## ⚙️ Fluxo ETL
+
+```text
+API → Pandas → PostgreSQL
+```
+
+---
+
+## 📥 Extração
+
+API utilizada:
+
+https://jsonplaceholder.typicode.com/posts
+
+---
+
+## 🔄 Transformações
+
+- Seleção de colunas
+- Renomeação
+- Padronização de texto
+- Criação de nova coluna
+
+---
+
+## 🗄️ Load
+
+Os dados são carregados automaticamente no PostgreSQL usando `to_sql()`.
+
+---
+
+## ▶️ Como executar
+
+### Instalar dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+### Executar ETL
+
+```bash
+python etl_api.py
+```
+
+---
+
+## 📊 Exemplo SQL
+
+```sql
+SELECT *
+FROM posts_api;
+```
+
+---
+
+## 👨‍💻 Autor
+
+Jairo Daguila
